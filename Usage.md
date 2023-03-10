@@ -14,14 +14,14 @@ Download the packaged program under Release
 Unzip the downloaded compressed package, find the StartUp.bat inside, and start the program through the script
 The startup script will output the following:
 ```
-1. Prepare necessary files
-2. Start Hmoe Pioneer normally
+1.Prepare necessary files
+2.Start Hmoe Pioneer normally
 3.Install HmoePioneer as your system service
-4. Uninstall the system service of HmoePioneer
+4.Uninstall the system service of HmoePioneer
 5.Start the system service of Hmoe Pioneer
-6. Stop the system service of Hmoe Pioneer
+6.Stop the system service of Hmoe Pioneer
 7.Full install Hmoe Pioneer automatically
-8. Exit
+8.Exit
 Please input your choice and press Enter:
 ```
 ### It needs to be explained here, if the downloaded version is the built-in version, there is no need to run the first step
